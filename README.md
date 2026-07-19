@@ -7,7 +7,7 @@ student) at C24 Bank, where I build production LLM and multi-agent systems. My w
 sides of the stack: shipping agentic tooling into production (MCP servers, LangGraph multi-agent
 workflows, OAuth-secured integrations) and the research that underpins it — reproducible data
 curation for multilingual LLM post-training and reasoning benchmarks. I care about systems that
-are measurable, grounded, and don't hallucinate. Currently relocating to NRW (Bochum) and open to
+are measurable, grounded, and don't hallucinate. Currently relocating to NRW and open to
 working-student roles now and full-time from 2027, remote-friendly.
 
 ## What I'm working on
@@ -31,7 +31,7 @@ levels. Paper: [arXiv:2506.15787](https://arxiv.org/abs/2506.15787) · Code: [Sc
 
 - Built **MCP (Model Context Protocol) servers** connecting LLM agents to 9 internal enterprise systems (issue tracking, documentation, code, analytics, office documents, and more) — from concept to production.
 - **Multi-agent systems** with LangGraph, OpenHands and n8n, including a duplicate-detection agent for ticket creation.
-- OAuth 2.0 across multiple MCP servers; cut token usage by moving tool payloads from JSON to the TOON format; prompt-injection-prevention best practices.
+- Secure agent infrastructure: standardized authentication across services, token-efficient tool payloads, and prompt-injection-prevention best practices.
 
 ## Tech stack
 
