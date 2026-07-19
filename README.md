@@ -29,7 +29,7 @@ levels. Paper: [arXiv:2506.15787](https://arxiv.org/abs/2506.15787) · Code: [Sc
 
 ## Selected work at C24 Bank
 
-- Built **MCP (Model Context Protocol) servers** for 9 internal systems (Jira, Confluence, Bitbucket, Zendesk, Matomo, i-doit, Excel, PowerPoint, OpenHands) — from concept to production.
+- Built **MCP (Model Context Protocol) servers** connecting LLM agents to 9 internal enterprise systems (issue tracking, documentation, code, analytics, office documents, and more) — from concept to production.
 - **Multi-agent systems** with LangGraph, OpenHands and n8n, including a duplicate-detection agent for ticket creation.
 - OAuth 2.0 across multiple MCP servers; cut token usage by moving tool payloads from JSON to the TOON format; prompt-injection-prevention best practices.
 
