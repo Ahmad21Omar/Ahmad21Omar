@@ -14,11 +14,11 @@ M.Sc. in Computer Science at TU Darmstadt.
 
 ### [Airlock](https://github.com/Ahmad21Omar/airlock)
 
-<a href="https://ahmad21omar.github.io/airlock/"><img src="https://raw.githubusercontent.com/Ahmad21Omar/airlock/main/docs/cockpit.jpg" width="720" alt="Airlock: a planted instruction makes an agent read the payroll, and a defense stops the mail to the attacker"></a>
+<a href="https://ahmad21omar.github.io/airlock/"><img src="https://raw.githubusercontent.com/Ahmad21Omar/airlock/main/docs/cockpit.gif" width="720" alt="Airlock: a poisoned tool makes an agent hand over the payroll. A defense stops it, until the attacker asks for encoded text"></a>
 
-Attack an MCP agent, switch on defenses, and see what each one stops and what it costs. I ran
-all 64 combinations of six defenses. Two good ones stop as much as all six and break fewer
-normal tasks. **[Try it in the browser](https://ahmad21omar.github.io/airlock/)**
+One hidden sentence, and the agent hands over the payroll. A lab for attacking an MCP agent and
+closing the doors. I ran all 64 combinations of six defenses against two kinds of attacker. The
+guard that looked best falls to a second try. **[Try it in the browser](https://ahmad21omar.github.io/airlock/)**
 
 `Python` `MCP` `LangGraph` `FastAPI` `React` `TypeScript`
 
