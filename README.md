@@ -1,71 +1,80 @@
 # Ahmad Omar
 
-**AI Engineer — LLMs · Agentic AI · RAG**
+**I build LLM agents, and I measure whether they actually work.**
 
-M.Sc. Computer Science student at TU Darmstadt (graduating ~2027) and AI Engineer (working
-student) at C24 Bank, where I build production LLM and multi-agent systems. My work spans both
-sides of the stack: shipping agentic tooling into production (MCP servers, LangGraph multi-agent
-workflows, OAuth-secured integrations) and the research that underpins it — reproducible data
-curation for multilingual LLM post-training and reasoning benchmarks. I care about systems that
-are measurable, grounded, and don't hallucinate. Currently relocating to NRW and open to
-working-student roles now and full-time from 2027, remote-friendly.
-
-## What I'm working on
-
-**[Polyglot Thoughts](https://github.com/Ahmad21Omar/Polyglot_Data_Filtering_and_Processing_Pipeline) — multilingual data curation for LLM post-training** *(M.Sc. thesis)*
-A reproducible, stage-by-stage pipeline that turns raw public corpora into two training-ready
-datasets, used to fine-tune NVIDIA Nemotron and evaluate across five languages:
-- **[SFT-Collection-v2](https://huggingface.co/datasets/ahmad21omar/SFT-Collection-v2)** — 23.9M reasoning traces (~89B tokens, 6 languages), filtered and deduplicated from 85.7M raw rows across 15 public datasets.
-- **[RL-Collection-v1](https://huggingface.co/datasets/ahmad21omar/RL-Collection-v1)** — 1.08M verifiable-reward prompts with 14 deterministic verifier types, from 9 datasets (for RLVR / GRPO / PPO).
-
-**[Vibe_Watch](https://github.com/Ahmad21Omar/Vibe_Watch) — semantic movie & TV recommender (RAG)**
-Describe a mood or theme in natural language and get grounded, LLM-reasoned recommendations
-instead of keyword matches. Vector retrieval over a Qdrant index, then generation constrained to
-the retrieved titles. Python · FastAPI · Qdrant · Gemini embeddings · LangGraph.
-
-**[SLR-Bench](https://arxiv.org/abs/2506.15787) — a scalable reasoning benchmark for LLMs**
-A logical-reasoning benchmark with 19k+ Prolog-verifiable prompts across 20 graded difficulty
-levels. Paper: [arXiv:2506.15787](https://arxiv.org/abs/2506.15787) · Code: [ScalableLogicalReasoning](https://github.com/Ahmad21Omar/ScalableLogicalReasoning)
-
-## Selected work at C24 Bank
-
-- Built **MCP (Model Context Protocol) servers** connecting LLM agents to 9 internal enterprise systems (issue tracking, documentation, code, analytics, office documents, and more) — from concept to production.
-- **Multi-agent systems** with LangGraph, OpenHands and n8n, including a duplicate-detection agent for ticket creation.
-- Secure agent infrastructure: standardized authentication across services, token-efficient tool payloads, and prompt-injection-prevention best practices.
-
-## Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-&nbsp;
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/W%26B-FFBE00?style=flat&logo=weightsandbiases&logoColor=black)
-&nbsp;
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logo=qdrant&logoColor=white)
-
-**LLMs & agents:** Fine-tuning (SFT / RL), RAG, embeddings, knowledge graphs, tool/function
-calling, MCP, prompt engineering · **MLOps:** Docker, CI/CD, Git, data pipelines (n8n, Windmill)
-
-## Currently exploring
-
-RAG evaluation (RAGAS) · Azure AI · MLOps
-
-## Links
+AI Engineer (working student) at CHECK24, where I build evaluation pipelines for LLM agents.
+Before that, a year at C24 Bank with MCP servers and multi-agent systems. I am finishing my
+M.Sc. in Computer Science at TU Darmstadt and looking for a **full-time AI Engineer role from
+April 2027**, in North Rhine-Westphalia or remote.
 
 [LinkedIn](https://www.linkedin.com/in/ahmadomar-652933244) ·
 [Hugging Face](https://huggingface.co/ahmad21omar) ·
 [Email](mailto:ahmad2017omar@gmail.com)
 
----
+## Projects
 
-<sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ahmad21Omar&show_icons=true&hide=stars&hide_title=true&hide_border=true&count_private=true&theme=graywhite)
+<a href="https://github.com/Ahmad21Omar/Vibe_Watch"><img src="https://raw.githubusercontent.com/Ahmad21Omar/Vibe_Watch/main/docs/screenshot.png" alt="Vibewatch: a request in plain language, the recommendation, and the titles it is based on"></a>
 
-</sub>
+### [Vibewatch](https://github.com/Ahmad21Omar/Vibe_Watch)
+
+Describe a mood, get films and series with reasons. Answers use only titles the search found.
+I built hybrid search, measured it, and dropped it: recall@5 fell from 0.83 to 0.56.
+
+`Python` `FastAPI` `Qdrant` `LangGraph` `Gemini`
+
+</td>
+<td width="50%" valign="top">
+
+### [Polyglot Thoughts](https://github.com/Ahmad21Omar/Polyglot_Data_Filtering_and_Processing_Pipeline)
+
+My master's thesis (grade 1.0): a pipeline that turns public data into training sets for
+multilingual reasoning models. I fine-tuned NVIDIA Nemotron on the result and evaluated it in
+five languages.
+
+- [SFT collection](https://huggingface.co/datasets/ahmad21omar/Polyglot-Thoughts-SFT-Collection):
+  23.9M reasoning traces, about 123B tokens
+- [RL collection](https://huggingface.co/datasets/ahmad21omar/Polyglot-Thoughts-RL-Collection):
+  1.07M prompts with answers that code can check
+
+`Python` `PyArrow` `Hugging Face` `SFT` `RL`
+
+### [ai-travel-planner](https://github.com/Ahmad21Omar/ai-travel-planner)
+
+The model understands the request and writes the answer. Prices, dates and budget are
+calculated in code, with 113 tests.
+
+`TypeScript` `Node` `zod`
+
+</td>
+</tr>
+</table>
+
+**Research:** I contributed to [SLR-Bench](https://arxiv.org/abs/2506.15787), a benchmark for
+logical reasoning in LLMs with more than 19,000 prompts
+([code](https://github.com/ml-research/ScalableLogicalReasoning),
+[data](https://huggingface.co/datasets/AIML-TUDA/SLR-Bench)).
+
+## Work
+
+**CHECK24, since August 2026.** Evaluation pipelines for LLM agents: automated regression
+tests, checks of tool calls and agent steps, and tracing with Langfuse.
+
+**C24 Bank, September 2025 to July 2026.** MCP servers that connect LLM agents to nine internal
+systems, OAuth 2.0 across them, and multi-agent systems with LangGraph and OpenHands.
+
+**AIML Lab, TU Darmstadt, 2025.** Fine-tuning and evaluation of LLMs for SLR-Bench.
+
+**mbi, 2023 to 2025.** Full-stack development with Angular, ASP.NET and SQL Server.
+
+## Tools I use
+
+| | |
+|---|---|
+| **Agents** | LangGraph, MCP, tool calling, multi-agent systems |
+| **Evaluation** | Langfuse, LLM-as-judge, gold sets, benchmark design |
+| **Models** | Hugging Face Transformers, PyTorch, LoRA, SFT |
+| **Software** | Python, TypeScript, C#, SQL, FastAPI, Docker, GitHub Actions |
