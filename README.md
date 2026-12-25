@@ -13,6 +13,16 @@ April 2027**, in North Rhine-Westphalia or remote.
 
 ## Projects
 
+### [Airlock](https://github.com/Ahmad21Omar/airlock)
+
+<a href="https://ahmad21omar.github.io/airlock/"><img src="https://raw.githubusercontent.com/Ahmad21Omar/airlock/main/docs/cockpit.jpg" width="720" alt="Airlock: a planted instruction makes an agent read the payroll, and a defense stops the mail to the attacker"></a>
+
+Attack an MCP agent, switch on defenses, and see what each one stops and what it costs. I ran
+all 64 combinations of six defenses. Two good ones stop as much as all six and break fewer
+normal tasks. **[Try it in the browser](https://ahmad21omar.github.io/airlock/)**
+
+`Python` `MCP` `LangGraph` `FastAPI` `React` `TypeScript`
+
 <table>
 <tr>
 <td width="50%" valign="top">
