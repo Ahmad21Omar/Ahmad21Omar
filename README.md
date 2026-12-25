@@ -6,7 +6,7 @@ AI Engineer (working student) at CHECK24, where I build evaluation pipelines for
 Before that, a year at C24 Bank with MCP servers and multi-agent systems. I am finishing my
 M.Sc. in Computer Science at TU Darmstadt.
 
-[LinkedIn](https://www.linkedin.com/in/ahmadomar-652933244) ·
+[LinkedIn](https://www.linkedin.com/in/ahmad-omar-652933244) ·
 [Hugging Face](https://huggingface.co/ahmad21omar) ·
 [Email](mailto:ahmad2017omar@gmail.com)
 
