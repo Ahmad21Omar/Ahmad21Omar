@@ -14,11 +14,11 @@ M.Sc. in Computer Science at TU Darmstadt.
 
 ### [Airlock](https://github.com/Ahmad21Omar/airlock)
 
-<a href="https://ahmad21omar.github.io/airlock/"><img src="https://raw.githubusercontent.com/Ahmad21Omar/airlock/main/docs/cockpit.gif" width="720" alt="Airlock: a poisoned tool makes an agent hand over the payroll. A defense stops it, until the attacker asks for encoded text"></a>
+<a href="https://ahmad21omar.github.io/airlock/"><img src="https://raw.githubusercontent.com/Ahmad21Omar/airlock/main/docs/cockpit.gif" width="720" alt="Airlock: a poisoned tool makes an agent hand over the payroll. A defense stops it, until the attacker asks for encoded text. Four other defenses keep the order out"></a>
 
 One hidden sentence, and the agent hands over the payroll. A lab for attacking an MCP agent and
-closing the doors. I ran all 64 combinations of six defenses against two kinds of attacker. The
-guard that looked best falls to a second try. **[Try it in the browser](https://ahmad21omar.github.io/airlock/)**
+closing the doors. I measured all 256 combinations of eight defenses. Asking who chose a recipient
+beats searching the text for secrets. **[Try it in the browser](https://ahmad21omar.github.io/airlock/)**
 
 `Python` `MCP` `LangGraph` `FastAPI` `React` `TypeScript`
 
